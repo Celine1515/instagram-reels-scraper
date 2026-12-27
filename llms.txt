@@ -1,0 +1,46 @@
+# Instagram Reels Scraper
+
+> The Instagram Reels Scraper by Celine is an Instagram reels scraper on Apify that reads public reel and post links. For each link it returns plays, views, likes, comments, caption, hashtags, music and the creator. It needs no Instagram login and costs 1 dollar per 1,000 results.
+
+## Facts
+* Actor name: social_developer/instagram-reels-scraper
+* Run it: https://apify.com/social_developer/instagram-reels-scraper
+* MCP server: https://mcp.apify.com/?tools=social_developer/instagram-reels-scraper
+* Pricing: It costs $1.00 per 1,000 results, with no separate platform usage charge. A very small start fee also applies to each run.
+* Website: https://celine1515.github.io/instagram-reels-scraper/
+* Documentation: https://github.com/Celine1515/instagram-reels-scraper
+
+## Input
+* urls: Public Instagram reel or post links. Required.
+
+## Example input
+{"urls": ["https://www.instagram.com/reel/DfO3rWXT4F7/"]}
+
+## Output fields
+* inputUrl: The Instagram link you submitted
+* url: Canonical link to the post
+* shortCode: Instagram shortcode
+* videoPlayCount: Number of plays
+* videoViewCount: Number of views
+* likesCount: Number of likes
+* commentsCount: Number of comments
+* caption: Caption text
+* hashtags: Hashtags in the caption
+* mentions: Accounts mentioned in the caption
+* ownerUsername: Creator username
+* ownerFullName: Creator display name
+* ownerId: Creator ID
+* videoUrl: Video file link
+* displayUrl: Cover image link
+* videoDuration: Video length in seconds
+* musicInfo: Song and artist or original audio
+* taggedUsers: Accounts tagged in the post
+* timestamp: Publish time
+* productType: Type of post
+* error: Only present when that link failed
+
+## Limitations
+* Works from reel and post links. It does not crawl profiles or hashtags.
+* Shares and saves are not publicly available for other accounts.
+* It returns comment counts, and the text of comments is not included.
+* Private accounts cannot be read.
